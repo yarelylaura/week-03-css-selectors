@@ -1,29 +1,36 @@
 
+/* Changes Oklahoma and Alabama text to crimson */
 .crimson {
     color: crimson;
 }
 
+/* Changes Miami and Notre Dame text to green */
 .green-team {
     color: green;
 }
 
+/* Changes Michigan text to Maize using a hex color */
 .maize {
     color: #ffcb05;
 }
 
+/* Changes Nebraska and Ohio State text to red */
 .red-team {
     color: red;
 }
 
+/* Changes Texas text to burnt orange */
 .burnt-orange {
     color: #bf5700;
 }
 
+/* Uses an ID selector to make the Yes button green */
 #yesButton {
     background-color: green;
     color: white;
 }
 
+/* Uses an ID selector to make the No button red */
 #noButton {
     background-color: red;
     color: white;
